@@ -130,6 +130,17 @@
       }
     },
     {
+      "repository": "upstream/Mu-Silicium",
+      "base_commit": "8471e47f5248ebbffc2e6196b683204163efe155",
+      "patch": "mu-silicium/8471e47/0002-enable-sm8750-windows-loader-errata.patch",
+      "sha256": "7d44368dc18afb43ab8ae907c98d0c543013d836c689c31a499b11d43fefded0",
+      "upstream": {
+        "status": "downstream",
+        "url": "https://github.com/slwyts/Project-SunUEFI",
+        "drop_when": "Remove when Silicium's Pakala platform declares the SM8750 ACTLR_EL1 and AMCNTENSET0_EL0 unimplemented errata so KernelErrataPatcherLib is linked without a downstream override. Verify WinPE reaches its boot UI and reads the internal volume on SM8750."
+      }
+    },
+    {
       "repository": "upstream/simple-init",
       "base_commit": "3d66a6e78d519dd050fbebde4db6c5ac933f9aa4",
       "patch": "simple-init.patch",

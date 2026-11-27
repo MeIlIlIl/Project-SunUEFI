@@ -1,0 +1,15 @@
+diff --git a/Silicon/Qualcomm/PakalaPkg/PakalaPkg.dsc.inc b/Silicon/Qualcomm/PakalaPkg/PakalaPkg.dsc.inc
+index 5b8b6c3..ea46267 100644
+--- a/Silicon/Qualcomm/PakalaPkg/PakalaPkg.dsc.inc
++++ b/Silicon/Qualcomm/PakalaPkg/PakalaPkg.dsc.inc
+@@ -17,8 +17,8 @@
+   #
+   # KEP
+   #
+-  HAS_ACTLR_EL1_UNIMPLEMENTED_ERRATA         = 0
+-  HAS_AMCNTENSET0_EL0_UNIMPLEMENTED_ERRATA   = 0
++  HAS_ACTLR_EL1_UNIMPLEMENTED_ERRATA         = 1
++  HAS_AMCNTENSET0_EL0_UNIMPLEMENTED_ERRATA   = 1
+   HAS_GIC_V3_WITHOUT_IRM_FLAG_SUPPORT_ERRATA = 0
+   HAS_PSCI_MEMPROTECT_FAILING_ERRATA         = 0
+ 
